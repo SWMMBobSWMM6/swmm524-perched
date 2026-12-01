@@ -107,6 +107,6 @@ Parity, measured: against the native build, 53 of 59 `.out` files byte-identical
 
 ## Credits and license
 
-The base engine is EPA SWMM 5.2.4 (Lewis Rossman, US EPA), which is public domain; see `README-EPA.md`. The perched option was written for the SWMM Enablement work of Robert Dickinson. Its reference points are soil physics from Nimmo (2004) on textural and structural porosity and Leij, Ghezzehei and Or (2002) on pore-size dynamics after tillage.
+The base engine is EPA SWMM 5.2.4 (Lewis Rossman, US EPA), which is public domain; see `README-EPA.md`. Robert Dickinson's changes (the perched option, its test harness and the WebAssembly build) are released under the MIT License; see `LICENSE`. The MIT License does not reach the EPA code they change, which stays public domain. The perched option was written for the SWMM Enablement work of Robert Dickinson. Its reference points are soil physics from Nimmo (2004) on textural and structural porosity and Leij, Ghezzehei and Or (2002) on pore-size dynamics after tillage.
 
 **AI use.** Claude (Anthropic) wrote the code changes, the test harness and this README at Bob Dickinson's direction. It also built and ran the engine and the controls. Bob set the requirements and reviews the results.
